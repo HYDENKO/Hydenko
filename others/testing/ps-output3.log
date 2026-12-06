@@ -1,0 +1,79 @@
+PS C:\Users\User\Desktop> .\ACL_check.ps1
+Get-Acl : Cannot find path 'HKEY_LOCAL_MACHINE\SOFTWARE\Microsoft\Windows\CurrentVersion\MMDevices\Audio' because it do
+es not exist.
+At C:\Users\User\Desktop\ACL_check.ps1:15 char:16
++         $acl = Get-Acl -LiteralPath $path
++                ~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : ObjectNotFound: (:) [Get-Acl], ItemNotFoundException
+    + FullyQualifiedErrorId : GetAcl_PathNotFound,Microsoft.PowerShell.Commands.GetAclCommand
+
+
+===== HKLM:\SOFTWARE\Microsoft\Windows\CurrentVersion\MMDevices\Audio =====
+OWNER:
+Get-Acl : Cannot find path 'HKEY_LOCAL_MACHINE\SOFTWARE\Microsoft\Windows\CurrentVersion\MMDevices\Audio\Render' becaus
+e it does not exist.
+At C:\Users\User\Desktop\ACL_check.ps1:15 char:16
++         $acl = Get-Acl -LiteralPath $path
++                ~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : ObjectNotFound: (:) [Get-Acl], ItemNotFoundException
+    + FullyQualifiedErrorId : GetAcl_PathNotFound,Microsoft.PowerShell.Commands.GetAclCommand
+
+
+===== HKLM:\SOFTWARE\Microsoft\Windows\CurrentVersion\MMDevices\Audio\Render =====
+OWNER:
+Get-Acl : Cannot find path 'HKEY_LOCAL_MACHINE\SOFTWARE\Microsoft\Windows\CurrentVersion\MMDevices\Audio\Render\{b30ccf
+50-d570-445e-9b90-8877b4005f88}' because it does not exist.
+At C:\Users\User\Desktop\ACL_check.ps1:15 char:16
++         $acl = Get-Acl -LiteralPath $path
++                ~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : ObjectNotFound: (:) [Get-Acl], ItemNotFoundException
+    + FullyQualifiedErrorId : GetAcl_PathNotFound,Microsoft.PowerShell.Commands.GetAclCommand
+
+
+===== HKLM:\SOFTWARE\Microsoft\Windows\CurrentVersion\MMDevices\Audio\Render\{b30ccf50-d570-445e-9b90-8877b4005f88} =====
+OWNER:
+Get-Acl : Cannot find path 'HKEY_LOCAL_MACHINE\SOFTWARE\Microsoft\Windows\CurrentVersion\MMDevices\Audio\Render\{843d61
+2c-ca9a-4b6c-9da9-ebf7ae22f656}' because it does not exist.
+At C:\Users\User\Desktop\ACL_check.ps1:15 char:16
++         $acl = Get-Acl -LiteralPath $path
++                ~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : ObjectNotFound: (:) [Get-Acl], ItemNotFoundException
+    + FullyQualifiedErrorId : GetAcl_PathNotFound,Microsoft.PowerShell.Commands.GetAclCommand
+
+
+===== HKLM:\SOFTWARE\Microsoft\Windows\CurrentVersion\MMDevices\Audio\Render\{843d612c-ca9a-4b6c-9da9-ebf7ae22f656} =====
+OWNER:
+Get-Acl : Cannot find path 'HKEY_LOCAL_MACHINE\SOFTWARE\Microsoft\Windows\CurrentVersion\MMDevices\Audio\Capture' becau
+se it does not exist.
+At C:\Users\User\Desktop\ACL_check.ps1:15 char:16
++         $acl = Get-Acl -LiteralPath $path
++                ~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : ObjectNotFound: (:) [Get-Acl], ItemNotFoundException
+    + FullyQualifiedErrorId : GetAcl_PathNotFound,Microsoft.PowerShell.Commands.GetAclCommand
+
+
+===== HKLM:\SOFTWARE\Microsoft\Windows\CurrentVersion\MMDevices\Audio\Capture =====
+OWNER:
+Get-Acl : Cannot find path 'HKEY_LOCAL_MACHINE\SOFTWARE\Microsoft\Windows\CurrentVersion\MMDevices\Audio\Capture\{031fc
+22d-7919-4372-8411-87630337170c}' because it does not exist.
+At C:\Users\User\Desktop\ACL_check.ps1:15 char:16
++         $acl = Get-Acl -LiteralPath $path
++                ~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : ObjectNotFound: (:) [Get-Acl], ItemNotFoundException
+    + FullyQualifiedErrorId : GetAcl_PathNotFound,Microsoft.PowerShell.Commands.GetAclCommand
+
+
+===== HKLM:\SOFTWARE\Microsoft\Windows\CurrentVersion\MMDevices\Audio\Capture\{031fc22d-7919-4372-8411-87630337170c} =====
+OWNER:
+Get-Acl : Cannot find path 'HKEY_LOCAL_MACHINE\SOFTWARE\Microsoft\Windows\CurrentVersion\MMDevices\Audio\Capture\{9933c
+972-8779-4478-b3ba-c0caadcBC20c}' because it does not exist.
+At C:\Users\User\Desktop\ACL_check.ps1:15 char:16
++         $acl = Get-Acl -LiteralPath $path
++                ~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : ObjectNotFound: (:) [Get-Acl], ItemNotFoundException
+    + FullyQualifiedErrorId : GetAcl_PathNotFound,Microsoft.PowerShell.Commands.GetAclCommand
+
+
+===== HKLM:\SOFTWARE\Microsoft\Windows\CurrentVersion\MMDevices\Audio\Capture\{9933c972-8779-4478-b3ba-c0caadcBC20c} =====
+OWNER:
+PS C:\Users\User\Desktop>
