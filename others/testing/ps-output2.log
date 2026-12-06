@@ -1,0 +1,69 @@
+PS C:\Windows\system32> Get-PnpDevice -Class AudioEndpoint -PresentOnly | Format-Table Status, FriendlyName, InstanceId -AutoSize
+
+Status FriendlyName                           InstanceId
+------ ------------                           ----------
+OK     Speakers (VIA HD Audio(Win 10))        SWD\MMDEVAPI\{0.0.0.00000000}.{B30CCF50-D570-445E-9B90-8877B4005F88}
+OK     Speakers (USB Audio Device)            SWD\MMDEVAPI\{0.0.0.00000000}.{843D612C-CA9A-4B6C-9DA9-EBF7AE22F656}
+OK     Microphone (USB Audio Device)          SWD\MMDEVAPI\{0.0.1.00000000}.{031FC22D-7919-4372-8411-87630337170C}
+OK     Microphone (UVC USB2.0 Camera (Audio)) SWD\MMDEVAPI\{0.0.1.00000000}.{9933C972-8779-4478-B3BA-C0CAADCBC20C}
+
+
+PS C:\Users\User\Desktop> .\check.ps1
+
+===== Render =====
+
+Endpoint                               DeviceState
+--------                               -----------
+{070e7679-7ff7-4afc-a5d8-74a87b60a847}           4
+{0af30b7f-ccf4-4146-9992-9414ba3a25f5}           4
+{398a7398-1a04-4165-bbb7-b88a1c244dff}           4
+{42562293-df12-4e92-8e07-6e9cc33bbf72}           4
+{5acbb87a-cdf9-462d-ab47-177d6bd1b990}           4
+{5c0eeab2-fa17-477d-adc9-4c583e0de7b3}           4
+{6c1d41a4-dd9f-4e47-b555-a3d1335fdf66}   536870916
+{6e2e4224-082b-4d55-b36d-5da6a0f09366}           4
+{783389b8-81fe-4de7-b76e-6dc34b202250}           8
+{843d612c-ca9a-4b6c-9da9-ebf7ae22f656}           1
+{8e793eb7-7298-4688-bc61-d1206863bdf3}           4
+{b30ccf50-d570-445e-9b90-8877b4005f88}           1
+{b90947e5-57df-4e75-a20a-1f0978b6d7dc}   536870916
+{e4ec6b5b-4917-4556-9103-687b9a5aa56b}           8
+{e6a6b524-352c-4be3-b31d-7a6342d67f50}   268435460
+{fa768286-cb37-4310-b9c3-befdabbcfc20}   536870916
+{fad4683d-9f9d-4ce1-8d6d-9dd684e5ef9b}   536870916
+
+
+
+===== Capture =====
+
+Endpoint                               DeviceState
+--------                               -----------
+{00a8c67d-5006-457e-9973-eecc54ceada0}   268435460
+{031fc22d-7919-4372-8411-87630337170c}           1
+{05f4ca84-aea7-4836-946e-636165a5481e}           4
+{07107682-af59-4e6c-a652-10ed9c8707de}           4
+{1258147c-872d-4bb8-9994-15fbc09e32fa}           4
+{12f84484-8ec6-4d20-a69b-d161cfa8ced4}   268435457
+{1953411f-f0c9-467a-81ce-7eabd57fe4c8}           4
+{3091a361-7056-4526-a034-b3c4f5eb5792}           4
+{33d720e9-9f7e-42d5-9e8a-f99f4e471f7a}           4
+{3a1134d0-a3be-43de-899f-3310be7773ea}           4
+{4dcc1fe9-81ca-4ad1-80c3-ced3d34dfacd}           8
+{503cee2e-1b61-4ca4-97ba-6c9c7eff14f9}           4
+{864a0371-2d8d-453e-8814-e46c4d41653a}   268435457
+{875c42b1-cdfc-4140-82cd-3c2f30a7638a}   805306372
+{8903fefc-7aa3-44ba-8e1a-7e6e5ffc076e}   805306372
+{924e4278-5667-4880-9cba-21ac2bfd690c}   268435460
+{975379d2-5ce9-42ea-b767-f4e3e945893d}           4
+{9933c972-8779-4478-b3ba-c0caadcbc20c}           1
+{9edfe043-8cb2-4b87-9569-f163d593e7d9}           4
+{a52f774e-8f22-481f-bb29-9b9b2d5810bf}           8
+{b62ce667-da82-4d2e-9e86-d1837f8b6d35}   268435460
+{d0bdc9dc-7874-4e7a-9a9c-1a4e556dcc22}           4
+{d28d3310-16d7-4a0f-b992-6ca45d4dba9f}           4
+{df117fbe-c03a-468e-8248-92913d81e813}   268435460
+{e1099aca-2724-4678-b189-d880b2613e5b}           4
+{e46bbc88-9bf9-48e9-8f0f-40b45a0ec243}   268435460
+{e4b44c71-4ff7-4f86-a2d8-983644b5acd8}           4
+{eacd6d63-0c3c-4e28-bf24-85cadde114fc}   268435460
+{f11b74bc-dbb0-423a-a259-fe8e0f5dc63d}   268435460
