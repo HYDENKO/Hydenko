@@ -67,3 +67,27 @@ Endpoint                               DeviceState
 {e4b44c71-4ff7-4f86-a2d8-983644b5acd8}           4
 {eacd6d63-0c3c-4e28-bf24-85cadde114fc}   268435460
 {f11b74bc-dbb0-423a-a259-fe8e0f5dc63d}   268435460
+
+PS C:\Users\User\Desktop> DISM.exe /Online /Cleanup-Image /CheckHealth
+
+Deployment Image Servicing and Management tool
+Version: 10.0.17763.5830
+
+Image Version: 10.0.17763.8880
+
+No component store corruption detected.
+The operation completed successfully.
+
+PS C:\Users\User\Desktop> DISM.exe /Online /Cleanup-Image /ScanHealth
+
+Deployment Image Servicing and Management tool
+Version: 10.0.17763.5830
+
+Image Version: 10.0.17763.8880
+
+[==                         5.0%                           ]
+Error: 1168
+
+Element not found.
+
+The DISM log file can be found at C:\Windows\Logs\DISM\dism.log
