@@ -76,4 +76,359 @@ At C:\Users\User\Desktop\ACL_check.ps1:15 char:16
 
 ===== HKLM:\SOFTWARE\Microsoft\Windows\CurrentVersion\MMDevices\Audio\Capture\{9933c972-8779-4478-b3ba-c0caadcBC20c} =====
 OWNER:
+
+
+PS C:\Users\User\Desktop> wevtutil el | findstr /i "Audio"
+Microsoft-Windows-Audio/CaptureMonitor
+Microsoft-Windows-Audio/GlitchDetection
+Microsoft-Windows-Audio/Informational
+Microsoft-Windows-Audio/Operational
+Microsoft-Windows-Audio/Performance
+Microsoft-Windows-Audio/PlaybackManager
+
+PS C:\Users\User\Desktop> .\check2.ps1
+
+
+TimeCreated      : 07.12.2026 0:57:06
+ProviderName     : Service Control Manager
+Id               : 7032
+LevelDisplayName : Error
+Message          : Диспетчеру керування службами не вдалося виконати дію (Перезапустити службу) після неочікуваного зав
+                   ершення роботи служби Windows Audio через таку причину:
+                   An instance of the service is already running.
+
+TimeCreated      : 07.12.2026 0:55:06
+ProviderName     : Service Control Manager
+Id               : 7031
+LevelDisplayName : Error
+Message          : Неочікуване завершення роботи служби Windows Audio. Це сталося 2 разів. Через 120000 мс буде виконан
+                   о такі дії: Перезапустити службу.
+
+TimeCreated      : 07.12.2026 0:47:58
+ProviderName     : Service Control Manager
+Id               : 7040
+LevelDisplayName : Information
+Message          : Тип запуску служби Windows Modules Installer змінено з автоматичний запуск на запит про запуск.
+
+TimeCreated      : 07.12.2026 0:47:50
+ProviderName     : Service Control Manager
+Id               : 7040
+LevelDisplayName : Information
+Message          : Тип запуску служби Windows Modules Installer змінено з запит про запуск на автоматичний запуск.
+
+TimeCreated      : 07.12.2026 0:46:29
+ProviderName     : Service Control Manager
+Id               : 7040
+LevelDisplayName : Information
+Message          : Тип запуску служби Windows Modules Installer змінено з автоматичний запуск на запит про запуск.
+
+TimeCreated      : 07.12.2026 0:45:58
+ProviderName     : Service Control Manager
+Id               : 7040
+LevelDisplayName : Information
+Message          : Тип запуску служби Windows Modules Installer змінено з запит про запуск на автоматичний запуск.
+
+TimeCreated      : 06.12.2026 23:56:52
+ProviderName     : Service Control Manager
+Id               : 7040
+LevelDisplayName : Information
+Message          : Тип запуску служби Background Intelligent Transfer Service змінено з автоматичний запуск на запит пр
+                   о запуск.
+
+TimeCreated      : 06.12.2026 23:37:23
+ProviderName     : Service Control Manager
+Id               : 7040
+LevelDisplayName : Information
+Message          : Тип запуску служби Background Intelligent Transfer Service змінено з запит про запуск на автоматични
+                   й запуск.
+
+TimeCreated      : 06.12.2026 21:57:06
+ProviderName     : Service Control Manager
+Id               : 7031
+LevelDisplayName : Error
+Message          : Неочікуване завершення роботи служби Windows Management Instrumentation. Це сталося 2 разів. Через 3
+                   00000 мс буде виконано такі дії: Перезапустити службу.
+
+TimeCreated      : 06.12.2026 21:57:06
+ProviderName     : Service Control Manager
+Id               : 7031
+LevelDisplayName : Error
+Message          : Неочікуване завершення роботи служби Update Orchestrator Service. Це сталося 2 разів. Через 300000 м
+                   с буде виконано такі дії: Перезапустити службу.
+
+TimeCreated      : 06.12.2026 21:57:06
+ProviderName     : Service Control Manager
+Id               : 7034
+LevelDisplayName : Error
+Message          : Неочікуване завершення роботи служби User Manager. Це сталося 2 разів.
+
+TimeCreated      : 06.12.2026 21:57:06
+ProviderName     : Service Control Manager
+Id               : 7034
+LevelDisplayName : Error
+Message          : Неочікуване завершення роботи служби Web Account Manager. Це сталося 2 разів.
+
+TimeCreated      : 06.12.2026 21:57:06
+ProviderName     : Service Control Manager
+Id               : 7031
+LevelDisplayName : Error
+Message          : Неочікуване завершення роботи служби Визначення устаткування оболонки. Це сталося 2 разів. Через 600
+                   00 мс буде виконано такі дії: Перезапустити службу.
+
+TimeCreated      : 06.12.2026 21:57:06
+ProviderName     : Service Control Manager
+Id               : 7031
+LevelDisplayName : Error
+Message          : Неочікуване завершення роботи служби User Profile Service. Це сталося 2 разів. Через 300000 мс буде
+                   виконано такі дії: Перезапустити службу.
+
+TimeCreated      : 06.12.2026 19:02:02
+ProviderName     : Service Control Manager
+Id               : 7040
+LevelDisplayName : Information
+Message          : Тип запуску служби Background Intelligent Transfer Service змінено з автоматичний запуск на запит пр
+                   о запуск.
+
+TimeCreated      : 06.12.2026 18:27:36
+ProviderName     : Service Control Manager
+Id               : 7040
+LevelDisplayName : Information
+Message          : Тип запуску служби Background Intelligent Transfer Service змінено з запит про запуск на автоматични
+                   й запуск.
+
+TimeCreated      : 06.12.2026 17:33:53
+ProviderName     : Service Control Manager
+Id               : 7031
+LevelDisplayName : Error
+Message          : Неочікуване завершення роботи служби Windows Management Instrumentation. Це сталося 1 разів. Через 1
+                   20000 мс буде виконано такі дії: Перезапустити службу.
+
+TimeCreated      : 06.12.2026 17:33:53
+ProviderName     : Service Control Manager
+Id               : 7031
+LevelDisplayName : Error
+Message          : Неочікуване завершення роботи служби Update Orchestrator Service. Це сталося 1 разів. Через 120000 м
+                   с буде виконано такі дії: Перезапустити службу.
+
+TimeCreated      : 06.12.2026 17:33:53
+ProviderName     : Service Control Manager
+Id               : 7034
+LevelDisplayName : Error
+Message          : Неочікуване завершення роботи служби User Manager. Це сталося 1 разів.
+
+TimeCreated      : 06.12.2026 17:33:53
+ProviderName     : Service Control Manager
+Id               : 7034
+LevelDisplayName : Error
+Message          : Неочікуване завершення роботи служби Web Account Manager. Це сталося 1 разів.
+
+TimeCreated      : 06.12.2026 17:33:53
+ProviderName     : Service Control Manager
+Id               : 7031
+LevelDisplayName : Error
+Message          : Неочікуване завершення роботи служби Визначення устаткування оболонки. Це сталося 1 разів. Через 600
+                   00 мс буде виконано такі дії: Перезапустити службу.
+
+TimeCreated      : 06.12.2026 17:33:53
+ProviderName     : Service Control Manager
+Id               : 7031
+LevelDisplayName : Error
+Message          : Неочікуване завершення роботи служби Планувальник завдань. Це сталося 1 разів. Через 0 мс буде викон
+                   ано такі дії: Перезапуск служби як окремого процесу.
+
+TimeCreated      : 06.12.2026 17:33:53
+ProviderName     : Service Control Manager
+Id               : 7031
+LevelDisplayName : Error
+Message          : Неочікуване завершення роботи служби User Profile Service. Це сталося 1 разів. Через 120000 мс буде
+                   виконано такі дії: Перезапустити службу.
+
+TimeCreated      : 06.12.2026 17:33:53
+ProviderName     : Service Control Manager
+Id               : 7034
+LevelDisplayName : Error
+Message          : Неочікуване завершення роботи служби Application Information. Це сталося 1 разів.
+
+TimeCreated      : 06.12.2026 16:13:56
+ProviderName     : Service Control Manager
+Id               : 7040
+LevelDisplayName : Information
+Message          : Тип запуску служби Background Intelligent Transfer Service змінено з автоматичний запуск на запит пр
+                   о запуск.
+
+TimeCreated      : 06.12.2026 15:47:53
+ProviderName     : Service Control Manager
+Id               : 7040
+LevelDisplayName : Information
+Message          : Тип запуску служби Background Intelligent Transfer Service змінено з запит про запуск на автоматични
+                   й запуск.
+
+TimeCreated      : 06.12.2026 15:39:46
+ProviderName     : Service Control Manager
+Id               : 7032
+LevelDisplayName : Error
+Message          : Диспетчеру керування службами не вдалося виконати дію (Перезапустити службу) після неочікуваного зав
+                   ершення роботи служби Windows Audio через таку причину:
+                   An instance of the service is already running.
+
+TimeCreated      : 06.12.2026 15:38:46
+ProviderName     : Service Control Manager
+Id               : 7031
+LevelDisplayName : Error
+Message          : Неочікуване завершення роботи служби Windows Audio. Це сталося 1 разів. Через 60000 мс буде виконано
+                    такі дії: Перезапустити службу.
+
+TimeCreated      : 06.12.2026 15:29:13
+ProviderName     : Service Control Manager
+Id               : 7026
+LevelDisplayName : Information
+Message          : Не вдалося завантажити драйвери завантаження або запуску системи:
+                   dam
+
+TimeCreated      : 06.12.2026 15:07:34
+ProviderName     : Service Control Manager
+Id               : 7026
+LevelDisplayName : Information
+Message          : Не вдалося завантажити драйвери завантаження або запуску системи:
+                   dam
+
+TimeCreated      : 06.12.2026 13:22:43
+ProviderName     : Service Control Manager
+Id               : 7040
+LevelDisplayName : Information
+Message          : Тип запуску служби Windows Modules Installer змінено з автоматичний запуск на запит про запуск.
+
+TimeCreated      : 06.12.2026 13:22:23
+ProviderName     : Service Control Manager
+Id               : 7040
+LevelDisplayName : Information
+Message          : Тип запуску служби Windows Modules Installer змінено з запит про запуск на автоматичний запуск.
+
+TimeCreated      : 06.12.2026 13:02:03
+ProviderName     : Service Control Manager
+Id               : 7026
+LevelDisplayName : Information
+Message          : Не вдалося завантажити драйвери завантаження або запуску системи:
+                   dam
+
+TimeCreated      : 06.12.2026 12:49:38
+ProviderName     : Service Control Manager
+Id               : 7026
+LevelDisplayName : Information
+Message          : Не вдалося завантажити драйвери завантаження або запуску системи:
+                   dam
+
+TimeCreated      : 06.12.2026 12:08:05
+ProviderName     : Service Control Manager
+Id               : 7040
+LevelDisplayName : Information
+Message          : Тип запуску служби Auto Time Zone Updater змінено з запит про запуск на вимкнуто.
+
+TimeCreated      : 06.12.2026 12:08:05
+ProviderName     : Service Control Manager
+Id               : 7040
+LevelDisplayName : Information
+Message          : Тип запуску служби Auto Time Zone Updater змінено з вимкнуто на запит про запуск.
+
+TimeCreated      : 06.12.2026 10:34:33
+ProviderName     : Service Control Manager
+Id               : 7026
+LevelDisplayName : Information
+Message          : Не вдалося завантажити драйвери завантаження або запуску системи:
+                   dam
+
+TimeCreated      : 06.12.2026 10:08:14
+ProviderName     : Service Control Manager
+Id               : 7026
+LevelDisplayName : Information
+Message          : Не вдалося завантажити драйвери завантаження або запуску системи:
+                   dam
+
+TimeCreated      : 06.12.2026 9:48:56
+ProviderName     : Service Control Manager
+Id               : 7040
+LevelDisplayName : Information
+Message          : Тип запуску служби Background Intelligent Transfer Service змінено з автоматичний запуск на запит пр
+                   о запуск.
+
+TimeCreated      : 06.12.2026 9:14:28
+ProviderName     : Service Control Manager
+Id               : 7040
+LevelDisplayName : Information
+Message          : Тип запуску служби Background Intelligent Transfer Service змінено з запит про запуск на автоматични
+                   й запуск.
+
+TimeCreated      : 06.12.2026 9:13:12
+ProviderName     : Service Control Manager
+Id               : 7040
+LevelDisplayName : Information
+Message          : Тип запуску служби Background Intelligent Transfer Service змінено з автоматичний запуск на запит пр
+                   о запуск.
+
+TimeCreated      : 06.12.2026 9:11:08
+ProviderName     : Service Control Manager
+Id               : 7040
+LevelDisplayName : Information
+Message          : Тип запуску служби Background Intelligent Transfer Service змінено з запит про запуск на автоматични
+                   й запуск.
+
+TimeCreated      : 06.12.2026 8:54:17
+ProviderName     : Service Control Manager
+Id               : 7040
+LevelDisplayName : Information
+Message          : Тип запуску служби Background Intelligent Transfer Service змінено з автоматичний запуск на запит пр
+                   о запуск.
+
+TimeCreated      : 06.12.2026 8:51:19
+ProviderName     : Service Control Manager
+Id               : 7040
+LevelDisplayName : Information
+Message          : Тип запуску служби Background Intelligent Transfer Service змінено з запит про запуск на автоматични
+                   й запуск.
+
+TimeCreated      : 06.12.2026 8:29:33
+ProviderName     : Service Control Manager
+Id               : 7040
+LevelDisplayName : Information
+Message          : Тип запуску служби Background Intelligent Transfer Service змінено з автоматичний запуск на запит пр
+                   о запуск.
+
+TimeCreated      : 06.12.2026 7:42:22
+ProviderName     : Service Control Manager
+Id               : 7040
+LevelDisplayName : Information
+Message          : Тип запуску служби Background Intelligent Transfer Service змінено з запит про запуск на автоматични
+                   й запуск.
+
+TimeCreated      : 06.12.2026 7:38:32
+ProviderName     : Service Control Manager
+Id               : 7026
+LevelDisplayName : Information
+Message          : Не вдалося завантажити драйвери завантаження або запуску системи:
+                   dam
+
+TimeCreated      : 06.12.2026 7:19:48
+ProviderName     : Service Control Manager
+Id               : 7040
+LevelDisplayName : Information
+Message          : Тип запуску служби Background Intelligent Transfer Service змінено з автоматичний запуск на запит пр
+                   о запуск.
+
+TimeCreated      : 06.12.2026 7:08:46
+ProviderName     : Service Control Manager
+Id               : 7026
+LevelDisplayName : Information
+Message          : Не вдалося завантажити драйвери завантаження або запуску системи:
+                   dam
+
+TimeCreated      : 06.12.2026 7:05:31
+ProviderName     : Service Control Manager
+Id               : 7040
+LevelDisplayName : Information
+Message          : Тип запуску служби Background Intelligent Transfer Service змінено з запит про запуск на автоматични
+                   й запуск.
+
+
+
+PS C:\Users\User\Desktop> .\cbs-errors.ps1
 PS C:\Users\User\Desktop>
