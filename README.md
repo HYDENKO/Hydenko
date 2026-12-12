@@ -1,0 +1,45 @@
+
+- 𝙋𝘾-𝙚𝙣𝙩𝙝𝙪𝙨𝙞𝙖𝙨𝙩✓
+- 𝙨𝙤𝙢𝙣𝙤𝙡𝙚𝙣𝙘𝙚✓
+- 𝟡𝟡𝟛𝙘𝙤𝙣𝙛𝙞𝙧𝙢𝙚𝙙✓
+
+## 💻 Working environment
+[![Windows 10 LTSC 2021](https://img.shields.io/badge/Win10%20IoT%20LTSC%20v22H2-0078D4?style=flat-square&logo=data:image/svg+xml;base64,PD94bWwgdmVyc2lvbj0iMS4wIiBlbmNvZGluZz0idXRmLTgiPz4KPHN2ZyB2aWV3Qm94PSIwIDAgMjU2IDI1NiIgeG1sbnM9Imh0dHA6Ly93d3cudzMub3JnLzIwMDAvc3ZnIj4KICA8ZyB0cmFuc2Zvcm09Im1hdHJpeCgwLjk5OTk5OTk5OTk5OTk5OTksIDAsIDAsIDAuOTk5OTk5OTk5OTk5OTk5OSwgMy41NTI3MTM2Nzg4MDA1MDFlLTE1LCAtMy41NTI3MTM2Nzg4MDA1MDFlLTE1KSI+CiAgICA8cGF0aCBkPSJNMCwyLjg0MjE3MDk0ZS0xNCBMMTIxLjMyODk5LDIuODQyMTcwOTRlLTE0IEwxMjEuMzI4OTksMTIxLjMyODk5IEwwLDEyMS4zMjg5OSBMMCwyLjg0MjE3MDk0ZS0xNCBaIE0xMzQuNjcxMDEsMi44NDIxNzA5NGUtMTQgTDI1NiwyLjg0MjE3MDk0ZS0xNCBMMjU2LDEyMS4zMjg5OSBMMTM0LjY3MTAxLDEyMS4zMjg5OSBMMTM0LjY3MTAxLDIuODQyMTcwOTRlLTE0IFogTTAsMTM0LjY3MTAxIEwxMjEuMzI4OTksMTM0LjY3MTAxIEwxMjEuMzI4OTksMjU2IEwwLDI1NiBMMCwxMzQuNjcxMDEgWiBNMTM0LjY3MTAxLDEzNC42NzEwMSBMMjU2LDEzNC42NzEwMSBMMjU2LDI1NiBMMTM0LjY3MTAxLDI1NiBMMTM0LjY3MTAxLDEzNC42NzEwMSBaIiBzdHlsZT0iZmlsbDogcmdiKDI1NSwgMjU1LCAyNTUpOyIvPgogIDwvZz4KPC9zdmc+&logoColor=white)](https://forums.mydigitallife.net/threads/discussion-windows-10-enterprise-iot-enterprise-n-ltsc-2021.84509)
+![Apple](https://img.shields.io/badge/MacOS-%23000000.svg?style=flat-square&logo=apple&logoColor=white)
+[![Windows 10 LTSC 2019](https://img.shields.io/badge/LTSC%20v1809-005FA2?style=flat-square&logo=data:image/svg+xml;base64,PD94bWwgdmVyc2lvbj0iMS4wIiBlbmNvZGluZz0idXRmLTgiPz4KPHN2ZyB2aWV3Qm94PSIwIDAgMjU2IDI1NiIgeG1sbnM9Imh0dHA6Ly93d3cudzMub3JnLzIwMDAvc3ZnIj4KICA8ZyB0cmFuc2Zvcm09Im1hdHJpeCgwLjk5OTk5OTk5OTk5OTk5OTksIDAsIDAsIDAuOTk5OTk5OTk5OTk5OTk5OSwgMy41NTI3MTM2Nzg4MDA1MDFlLTE1LCAtMy41NTI3MTM2Nzg4MDA1MDFlLTE1KSI+CiAgICA8cGF0aCBkPSJNMCwyLjg0MjE3MDk0ZS0xNCBMMTIxLjMyODk5LDIuODQyMTcwOTRlLTE0IEwxMjEuMzI4OTksMTIxLjMyODk5IEwwLDEyMS4zMjg5OSBMMCwyLjg0MjE3MDk0ZS0xNCBaIE0xMzQuNjcxMDEsMi44NDIxNzA5NGUtMTQgTDI1NiwyLjg0MjE3MDk0ZS0xNCBMMjU2LDEyMS4zMjg5OSBMMTM0LjY3MTAxLDEyMS4zMjg5OSBMMTM0LjY3MTAxLDIuODQyMTcwOTRlLTE0IFogTTAsMTM0LjY3MTAxIEwxMjEuMzI4OTksMTM0LjY3MTAxIEwxMjEuMzI4OTksMjU2IEwwLDI1NiBMMCwxMzQuNjcxMDEgWiBNMTM0LjY3MTAxLDEzNC42NzEwMSBMMjU2LDEzNC42NzEwMSBMMjU2LDI1NiBMMTM0LjY3MTAxLDI1NiBMMTM0LjY3MTAxLDEzNC42NzEwMSBaIiBzdHlsZT0iZmlsbDogcmdiKDI1NSwgMjU1LCAyNTUpOyIvPgogIDwvZz4KPC9zdmc+&logoColor=00CCFF)](https://forums.mydigitallife.net/threads/discussion-windows-10-enterprise-n-ltsb-2016.73435/)
+[![Windows 8.1 Lite](https://img.shields.io/badge/Win8.1%20Industry%20Pro-00188E?style=flat-square&logo=data:image/svg+xml;base64,PD94bWwgdmVyc2lvbj0iMS4wIiBlbmNvZGluZz0idXRmLTgiPz4KPHN2ZyB2aWV3Qm94PSIwIDAgMjU2IDI1NiIgeG1sbnM9Imh0dHA6Ly93d3cudzMub3JnLzIwMDAvc3ZnIj4KICA8ZyB0cmFuc2Zvcm09Im1hdHJpeCgwLjk5OTk5OTk5OTk5OTk5OTksIDAsIDAsIDAuOTk5OTk5OTk5OTk5OTk5OSwgMy41NTI3MTM2Nzg4MDA1MDFlLTE1LCAtMy41NTI3MTM2Nzg4MDA1MDFlLTE1KSI+CiAgICA8cGF0aCBkPSJNMCwyLjg0MjE3MDk0ZS0xNCBMMTIxLjMyODk5LDIuODQyMTcwOTRlLTE0IEwxMjEuMzI4OTksMTIxLjMyODk5IEwwLDEyMS4zMjg5OSBMMCwyLjg0MjE3MDk0ZS0xNCBaIE0xMzQuNjcxMDEsMi44NDIxNzA5NGUtMTQgTDI1NiwyLjg0MjE3MDk0ZS0xNCBMMjU2LDEyMS4zMjg5OSBMMTM0LjY3MTAxLDEyMS4zMjg5OSBMMTM0LjY3MTAxLDIuODQyMTcwOTRlLTE0IFogTTAsMTM0LjY3MTAxIEwxMjEuMzI4OTksMTM0LjY3MTAxIEwxMjEuMzI4OTksMjU2IEwwLDI1NiBMMCwxMzQuNjcxMDEgWiBNMTM0LjY3MTAxLDEzNC42NzEwMSBMMjU2LDEzNC42NzEwMSBMMjU2LDI1NiBMMTM0LjY3MTAxLDI1NiBMMTM0LjY3MTAxLDEzNC42NzEwMSBaIiBzdHlsZT0iZmlsbDogcmdiKDI1NSwgMjU1LCAyNTUpOyIvPgogIDwvZz4KPC9zdmc+&logoColor=white)](https://msembedded.biz/en/embedded-software/windows-embedded-81-industry-pro)
+[![Android 11](https://img.shields.io/badge/Android%2011-3ddc84?style=flat-square&logo=android&logoColor=0D1117)](https://www.android.com/android-11/)
+[![Android 7.1.2](https://img.shields.io/badge/Android%207.1.2-EEC8C2?style=flat-square&logo=android&logoColor=5DAB24)](https://www.androidauthority.com/android-7-0-features-673002/)
+[![Android 5.1](https://img.shields.io/badge/Android%205.1-7BC258?style=flat-square&logo=android&logoColor=ffffff)](https://www.androidauthority.com/android-5-1-lollipop-everything-need-know-600444/)
+
+
+<hr>
+
+
+## 📜 Social media profiles
+<p align="left">
+    <a href="https://forum.xda-developers.com/t/index-redmi-3-custom-roms-kernels-etc-19-02-2021.4099085/"><img height="40px" src="https://github.com/HYDENKO/Hydenko/raw/main/icons/XDA_dev-ICON_v8_by_Hydenko.svg" /></a>&nbsp;&nbsp;&nbsp;
+<!--    <a href="https://reddit.com/user/"><img height="40px" src="https://github.com/gauravghongde/social-icons/raw/master/SVG/Color/Reddit.svg" /></a>&nbsp;&nbsp;&nbsp;-->
+    <a href="https://twitter.com/Nate_Hydenko"><img height="40px" src="https://github.com/gauravghongde/social-icons/raw/master/SVG/Color/Twitter.svg" /></a>&nbsp;&nbsp;&nbsp;
+    <a href="https://instagram.com/Nate_Hydenko"><img height="40px" src="https://github.com/gauravghongde/social-icons/raw/master/SVG/Color/Instagram.svg" /></a>&nbsp;&nbsp;&nbsp;
+    <a href="https://steamcommunity.com/id/Nate_Hydenko"><img height="40px" src="https://github.com/HYDENKO/Hydenko/raw/main/icons/Steam_LikeStock.svg" /></a>&nbsp;&nbsp;&nbsp;
+
+<hr>
+<!--
+## 😶‍🌫️⤵️
+
+![](https://komarev.com/ghpvc/?username=Retapich&style=for-the-badge)
+
+
+
+samples:
+    <a href="https://www.youtube.com/@NAKADZI"><img height="40px" src="https://github.com/gauravghongde/social-icons/raw/master/SVG/Color/Youtube.svg" /></a>&nbsp;&nbsp;&nbsp;
+- 🔭 I’m currently working on ...
+- 🌱 I’m currently learning ...
+- 👯 I’m looking to collaborate on ...
+- 🤔 I’m looking for help with ...
+- 💬 Ask me about ...
+- 📫 How to reach me: ...
+- 😄 Pronouns: ...
+- ⚡ Fun fact: ...
+-->
