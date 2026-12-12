@@ -1,0 +1,60 @@
+C:\Windows\system32>dism /Online /Get-PackageInfo /PackageName:Package_for_ServicingStack_4121~31bf3856ad364e35~amd64~~17763.4121.1.1
+
+Deployment Image Servicing and Management tool
+Version: 10.0.17763.5830
+
+Image Version: 10.0.17763.8880
+
+Package information:
+
+Package Identity : Package_for_ServicingStack_4121~31bf3856ad364e35~amd64~~17763.4121.1.1
+Applicable : Yes
+Copyright : Microsoft Corporation
+Company : Microsoft Corporation
+Creation Time :
+Description : Fix for ServicingStack 10.0.17763.4121
+Install Client : UpdateAgentLCU
+Install Package Name : Package_for_ServicingStack_4121~31bf3856ad364e35~amd64~~17763.4121.1.1.mum
+Install Time : 19.06.2023 15:26
+Last Update Time :
+Name : Servicing Stack 10.0.17763.4121
+Product Name : Package_for_ServicingStack_4121
+Product Version :
+Release Type : Security Update
+Restart Required : Possible
+Support Information :
+State : Installed
+Completely offline capable : No
+Self servicing package : Yes
+Capability Identity :
+
+Custom Properties:
+
+Dependency : Language Pack
+
+Features listing for package : Package_for_ServicingStack_4121~31bf3856ad364e35~amd64~~17763.4121.1.1
+
+(No features found for this package)
+
+The operation completed successfully.
+
+C:\Windows\system32>reg query "HKLM\SOFTWARE\Microsoft\Windows\CurrentVersion\Component Based Servicing\Packages\Package_11_for_KB5023789~31bf3856ad364e35~amd64~~17763.4121.1.1" /v CurrentState
+
+
+ERROR: The system was unable to find the specified registry key or value.
+
+C:\Windows\system32>dism /Online /Cleanup-Image /ScanHealth /LogPath:"%USERPROFILE%\Desktop\ScanHealth-online.log"
+
+Deployment Image Servicing and Management tool
+Version: 10.0.17763.5830
+
+Image Version: 10.0.17763.8880
+
+[==                         5.0%                           ]
+Error: 1168
+
+Element not found.
+
+The DISM log file can be found at C:\Users\User\Desktop\ScanHealth-online.log
+
+C:\Windows\system32>powershell -NoProfile -Command "Select-String -Path ($env:windir + '\Logs\CBS\CBS.log') -Pattern '0x80070490|ERROR_NOT_FOUND|Package_11_for_KB5023789' -Context 5,5 | Select-Object -Last 40 | Out-File (Join-Path $env:USERPROFILE 'Desktop\CBS-context.txt') -Width 260"
