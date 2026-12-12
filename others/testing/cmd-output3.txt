@@ -1,0 +1,28 @@
+C:\Windows\system32>DISM /Online /Cleanup-Image /RestoreHealth /LogPath:"%USERPROFILE%\Desktop\RestoreHealth-online.log"
+
+Deployment Image Servicing and Management tool
+Version: 10.0.17763.5830
+
+Image Version: 10.0.17763.8880
+
+[==                         4.5%                           ]
+Error: 1168
+
+Element not found.
+
+The DISM log file can be found at C:\Users\User\Desktop\RestoreHealth-online.log
+
+C:\Windows\system32>dir C:\Windows\Logs\CBS\CheckSUR*
+ Volume in drive C is System
+ Volume Serial Number is 82FC-DC98
+
+ Directory of C:\Windows\Logs\CBS
+
+File Not Found
+
+C:\Windows\system32>findstr /i /c:"CBS Watchlist Component Missing" /c:"CBS Metadata Corruption" /c:"CheckSur:" /c:"Failed to run Detect and repair" C:\Windows\Logs\CBS\CBS.log > "%USERPROFILE%\Desktop\CBS-after-restore.txt"
+
+C:\Windows\system32>reg query "HKLM\SOFTWARE\Microsoft\Windows\CurrentVersion\Component Based Servicing\Packages\Package_11_for_KB5023789~31bf3856ad364e35~amd64~~17763.4121.1.1"
+
+
+C:\Windows\system32>
